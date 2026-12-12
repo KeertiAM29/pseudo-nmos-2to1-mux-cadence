@@ -44,15 +44,6 @@ The circuit consists of:
 * NMOS transistors forming the pull-down network
 * Output node connected to an inverter for signal restoration
 
----
-
-## Testbench Setup
-
-![Testbench](testbench.jpeg)
-
-* Pulse voltage sources are applied to inputs A, B, and select line S
-* DC supply voltage of 1.8V is used
-* Output of pseudo-NMOS MUX is connected to a CMOS inverter
 
 ---
 
